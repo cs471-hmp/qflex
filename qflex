@@ -107,7 +107,6 @@ def fw(
     )]=30,
     qstats_dir: Annotated[str, typer.Option(
         help="Record the per-quantum host-time breakdown of fw-qemu (-quantum ...,stats=) in this folder of the run folder, e.g. qstats. "
-             "The folder is emptied before the run. Analyze it with scripts/qstats_analyze.py. Needs the parallel mode. Default: not recorded."
     )]="",
 ):
     """
